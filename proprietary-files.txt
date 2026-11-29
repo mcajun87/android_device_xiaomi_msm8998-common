@@ -86,6 +86,13 @@ vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.0.so|475311f05f103b23654253e1dc
 vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.1.so|f191bd8bb067e57a06af89ce2f9a9ea703bb2516
 vendor/lib64/vendor.qti.hardware.fm@1.0.so|12c1ca37da7c6628f7b09cb3865818f72b8fef68
 
+# Bluetooth (A2DP) - from Zebra helios-user-14-14-23-05.00-UG-U05-STD-HEL-04-5-release-keys
+vendor/lib/hw/audio.bluetooth_qti.default.so|b0e7b61f6e134288dfbed2452fc66a4c4f65947e
+vendor/lib/hw/vendor.qti.hardware.bluetooth_audio@2.0-impl.so|5843d263fea458697d835432cbabc658dd814504
+vendor/lib/btaudio_offload_if.so|a069cee50d368153b597f4f53483559764d77f37
+vendor/lib/libbluetooth_audio_session_qti.so|2e5e552bef57aea5fd0d4a514413d4a229b95b09
+vendor/lib/libbluetooth_audio_session_qti_2_1.so|88eda2215254242ffba3ed9298a010aace098db9
+
 # Camera
 vendor/lib/hw/camera.msm8998.so
 vendor/lib/libFaceGrade.so
